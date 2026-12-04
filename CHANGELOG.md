@@ -1,3 +1,13 @@
+# [3.0.0](https://github.com/CoCreateJS/pwa/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([d9cbfa5](https://github.com/CoCreateJS/pwa/commit/d9cbfa5b8cd7ade169b898bc62543f7bef7899bd))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/pwa/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
