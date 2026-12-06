@@ -1,16 +1,15 @@
 {
   "name": "@cocreate/pwa",
   "version": "3.0.0",
-  "description": "A simple pwa component in vanilla javascript. Easily configured using HTML5 data-attributes and/or JavaScript API.",
+  "description": "Browser install-prompt component for Progressive Web Apps, capturing the native install event so applications can provide a custom install button.",
   "keywords": [
+    "javascript",
+    "browser",
     "pwa",
-    "low-code",
-    "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "progressive-web-app",
+    "install-prompt",
+    "web-app",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
@@ -44,7 +43,6 @@
   },
   "allowScripts": {
     "@cocreate/actions@1.21.4": true,
-    "@cocreate/local-storage@1.16.5": true,
     "@cocreate/observer@1.19.0": true,
     "@cocreate/utils@1.42.2": true,
     "@cocreate/webpack@1.4.3": true
