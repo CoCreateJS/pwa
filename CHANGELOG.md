@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/pwa/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([4ee16b1](https://github.com/CoCreateJS/pwa/commit/4ee16b12c2f36248756e7558b200d1acf7ace41f))
+
 # [3.0.0](https://github.com/CoCreateJS/pwa/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 

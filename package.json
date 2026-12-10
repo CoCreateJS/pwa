@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/pwa",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "Browser install-prompt component for Progressive Web Apps, capturing the native install event so applications can provide a custom install button.",
   "keywords": [
     "javascript",
